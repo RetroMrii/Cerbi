@@ -1,0 +1,38 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE
+.vscode/
+.idea/
+
+# Secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Private investigation evidence
+/evidence/*
+!/evidence/.gitkeep
+
+# Generated analysis outputs
+/outputs/*
+!/outputs/.gitkeep
+
+# Operating system
+.DS_Store
+Thumbs.db
