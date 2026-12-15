@@ -1,0 +1,459 @@
+{
+  "schema_version": 1,
+  "submission": {
+    "context_binding": "0000000000000000000000000000000000000000000000000000000000000000",
+    "external_reviews": [
+      {
+        "review_id": "EXT-001",
+        "claim_record_id": "E9611-A001-R0001",
+        "claim_binding": "0000000000000000000000000000000000000000000000000000000000000000",
+        "reviewer": {
+          "reviewer_id": "SIMULATED-ACADEMIC-REVIEWER",
+          "reviewed_at": "2026-02-04T00:00:00+00:00",
+          "review_origin": "simulated",
+          "confidence": "medium",
+          "confidence_rationale": "Synthetic review with explicit evidence limitations; not actual academic conclusions"
+        },
+        "existence": "reviewer_verified",
+        "fidelity": "reviewer_verified",
+        "applicability": "applicable",
+        "factor_category": "opportunity",
+        "affected_asset_id": "SYNTH-PASSWORD-ENABLED",
+        "affected_service": "ssh",
+        "related_finding_ids": [
+          "F-006"
+        ],
+        "verification_method": "Simulated inspection of fabricated publication text; no real publication reviewed",
+        "existence_rationale": "Fabricated example exists only as synthetic fixture",
+        "fidelity_rationale": "Simulated fidelity check of the fabricated structured assertion",
+        "applicability_rationale": "Simulated exact service context review",
+        "exposure_limitations": [
+          "No actual exposure or attack is established"
+        ],
+        "scenario": null,
+        "limitations": [],
+        "supersedes": null
+      },
+      {
+        "review_id": "EXT-002",
+        "claim_record_id": "E9611-A001-R0002",
+        "claim_binding": "0000000000000000000000000000000000000000000000000000000000000000",
+        "reviewer": {
+          "reviewer_id": "SIMULATED-ACADEMIC-REVIEWER",
+          "reviewed_at": "2026-02-04T00:00:00+00:00",
+          "review_origin": "simulated",
+          "confidence": "medium",
+          "confidence_rationale": "Synthetic review with explicit evidence limitations; not actual academic conclusions"
+        },
+        "existence": "reviewer_verified",
+        "fidelity": "reviewer_verified",
+        "applicability": "conditional",
+        "factor_category": "threat",
+        "affected_asset_id": "SYNTH-PASSWORD-ENABLED",
+        "affected_service": "ssh",
+        "related_finding_ids": [
+          "F-006"
+        ],
+        "verification_method": "Simulated inspection of fabricated publication text; no real publication reviewed",
+        "existence_rationale": "Fabricated example exists only as synthetic fixture",
+        "fidelity_rationale": "Simulated fidelity check of the fabricated structured assertion",
+        "applicability_rationale": "Simulated exact service context review",
+        "exposure_limitations": [
+          "No actual exposure or attack is established"
+        ],
+        "scenario": "Only if this synthetic SSH service becomes remotely exposed; current exposure is unverified",
+        "limitations": [],
+        "supersedes": null
+      }
+    ],
+    "factor_requests": [
+      {
+        "proposal_id": "PROP-001",
+        "policy_id": "DEMO-STRENGTH",
+        "finding_ids": [
+          "F-004"
+        ],
+        "classification_rationale": "Simulated security relevance reviewed against the actual control condition",
+        "applicability_context": "Exact synthetic assessed asset and service; no inference of exploitability",
+        "claim_record_id": null,
+        "observation_reference": null,
+        "limitations": []
+      },
+      {
+        "proposal_id": "PROP-002",
+        "policy_id": "DEMO-WEAKNESS",
+        "finding_ids": [
+          "F-006"
+        ],
+        "classification_rationale": "Simulated security relevance reviewed against the actual control condition",
+        "applicability_context": "Exact synthetic assessed asset and service; no inference of exploitability",
+        "claim_record_id": null,
+        "observation_reference": null,
+        "limitations": []
+      },
+      {
+        "proposal_id": "PROP-003",
+        "policy_id": "DEMO-OPPORTUNITY",
+        "finding_ids": [
+          "F-006"
+        ],
+        "classification_rationale": "Simulated security relevance reviewed against the actual control condition",
+        "applicability_context": "Exact synthetic assessed asset and service; no inference of exploitability",
+        "claim_record_id": "E9611-A001-R0001",
+        "observation_reference": null,
+        "limitations": []
+      },
+      {
+        "proposal_id": "PROP-004",
+        "policy_id": "DEMO-THREAT",
+        "finding_ids": [
+          "F-006"
+        ],
+        "classification_rationale": "Simulated security relevance reviewed against the actual control condition",
+        "applicability_context": "Exact synthetic assessed asset and service; no inference of exploitability",
+        "claim_record_id": "E9611-A001-R0002",
+        "observation_reference": null,
+        "limitations": []
+      },
+      {
+        "proposal_id": "PROP-005",
+        "policy_id": "DEMO-WEAKNESS",
+        "finding_ids": [],
+        "classification_rationale": "Simulated security relevance reviewed against the actual control condition",
+        "applicability_context": "Exact synthetic assessed asset and service; no inference of exploitability",
+        "claim_record_id": null,
+        "observation_reference": {
+          "investigation_id": "SYNTH-PIPELINE",
+          "analysis_run_id": "demo-control",
+          "observation_category": "configuration_assessment",
+          "observation_id": "OBS-CFG-003"
+        },
+        "limitations": []
+      }
+    ],
+    "classification_reviews": [
+      {
+        "review_id": "SWREV-001",
+        "proposal_id": "PROP-001",
+        "proposal_binding": "0000000000000000000000000000000000000000000000000000000000000000",
+        "reviewer": {
+          "reviewer_id": "SIMULATED-ACADEMIC-REVIEWER",
+          "reviewed_at": "2026-02-04T00:00:00+00:00",
+          "review_origin": "simulated",
+          "confidence": "medium",
+          "confidence_rationale": "Synthetic review with explicit evidence limitations; not actual academic conclusions"
+        },
+        "disposition": "accepted",
+        "accepted_category": "strength",
+        "decision_rationale": "Simulated explicit acceptance of this limited factor and its documented policy",
+        "supporting_record_ids": [
+          "E9513-A001-R0005",
+          "E9513-A001-R0006",
+          "E9513-A001-R0007",
+          "E9513-A001-R0008",
+          "E9514-A001-R0001",
+          "E9514-A001-R0002",
+          "E9514-A001-R0003",
+          "E9514-A001-R0004"
+        ],
+        "corrected_policy_id": null,
+        "missing_evidence": [],
+        "limitations": [],
+        "supersedes": null
+      },
+      {
+        "review_id": "SWREV-002",
+        "proposal_id": "PROP-002",
+        "proposal_binding": "0000000000000000000000000000000000000000000000000000000000000000",
+        "reviewer": {
+          "reviewer_id": "SIMULATED-ACADEMIC-REVIEWER",
+          "reviewed_at": "2026-02-04T00:00:00+00:00",
+          "review_origin": "simulated",
+          "confidence": "medium",
+          "confidence_rationale": "Synthetic review with explicit evidence limitations; not actual academic conclusions"
+        },
+        "disposition": "accepted",
+        "accepted_category": "weakness",
+        "decision_rationale": "Simulated explicit acceptance of this limited factor and its documented policy",
+        "supporting_record_ids": [
+          "E9513-A001-R0009",
+          "E9513-A001-R0010",
+          "E9513-A001-R0011",
+          "E9513-A001-R0012",
+          "E9514-A001-R0005",
+          "E9514-A001-R0006",
+          "E9514-A001-R0007",
+          "E9514-A001-R0008"
+        ],
+        "corrected_policy_id": null,
+        "missing_evidence": [],
+        "limitations": [],
+        "supersedes": null
+      },
+      {
+        "review_id": "SWREV-003",
+        "proposal_id": "PROP-003",
+        "proposal_binding": "0000000000000000000000000000000000000000000000000000000000000000",
+        "reviewer": {
+          "reviewer_id": "SIMULATED-ACADEMIC-REVIEWER",
+          "reviewed_at": "2026-02-04T00:00:00+00:00",
+          "review_origin": "simulated",
+          "confidence": "medium",
+          "confidence_rationale": "Synthetic review with explicit evidence limitations; not actual academic conclusions"
+        },
+        "disposition": "accepted",
+        "accepted_category": "opportunity",
+        "decision_rationale": "Simulated explicit acceptance of this limited factor and its documented policy",
+        "supporting_record_ids": [
+          "E9513-A001-R0009",
+          "E9513-A001-R0010",
+          "E9513-A001-R0011",
+          "E9513-A001-R0012",
+          "E9514-A001-R0005",
+          "E9514-A001-R0006",
+          "E9514-A001-R0007",
+          "E9514-A001-R0008",
+          "E9611-A001-R0001"
+        ],
+        "corrected_policy_id": null,
+        "missing_evidence": [],
+        "limitations": [],
+        "supersedes": null
+      },
+      {
+        "review_id": "SWREV-004",
+        "proposal_id": "PROP-004",
+        "proposal_binding": "0000000000000000000000000000000000000000000000000000000000000000",
+        "reviewer": {
+          "reviewer_id": "SIMULATED-ACADEMIC-REVIEWER",
+          "reviewed_at": "2026-02-04T00:00:00+00:00",
+          "review_origin": "simulated",
+          "confidence": "medium",
+          "confidence_rationale": "Synthetic review with explicit evidence limitations; not actual academic conclusions"
+        },
+        "disposition": "accepted",
+        "accepted_category": "threat",
+        "decision_rationale": "Simulated explicit acceptance of this limited factor and its documented policy",
+        "supporting_record_ids": [
+          "E9513-A001-R0009",
+          "E9513-A001-R0010",
+          "E9513-A001-R0011",
+          "E9513-A001-R0012",
+          "E9514-A001-R0005",
+          "E9514-A001-R0006",
+          "E9514-A001-R0007",
+          "E9514-A001-R0008",
+          "E9611-A001-R0002"
+        ],
+        "corrected_policy_id": null,
+        "missing_evidence": [],
+        "limitations": [],
+        "supersedes": null
+      },
+      {
+        "review_id": "SWREV-005",
+        "proposal_id": "PROP-005",
+        "proposal_binding": "0000000000000000000000000000000000000000000000000000000000000000",
+        "reviewer": {
+          "reviewer_id": "SIMULATED-ACADEMIC-REVIEWER",
+          "reviewed_at": "2026-02-04T00:00:00+00:00",
+          "review_origin": "simulated",
+          "confidence": "medium",
+          "confidence_rationale": "Synthetic review with explicit evidence limitations; not actual academic conclusions"
+        },
+        "disposition": "inconclusive",
+        "accepted_category": null,
+        "decision_rationale": "Simulated explicit acceptance of this limited factor and its documented policy",
+        "supporting_record_ids": [],
+        "corrected_policy_id": null,
+        "missing_evidence": [
+          "Resolve contradictory configuration with independent evidence before factual SWOT classification"
+        ],
+        "limitations": [],
+        "supersedes": null
+      }
+    ],
+    "conclusions": [
+      {
+        "conclusion_id": "CON-001",
+        "research_question_reference": "RQ-AUTH",
+        "statement": "Synthetic evidence supports the specific protective authentication condition under demonstration policy",
+        "finding_ids": [],
+        "entry_references": [
+          {
+            "entry_id": "S-001",
+            "binding": "0000000000000000000000000000000000000000000000000000000000000000"
+          }
+        ],
+        "reviewer": {
+          "reviewer_id": "SIMULATED-ACADEMIC-REVIEWER",
+          "reviewed_at": "2026-02-04T00:00:00+00:00",
+          "review_origin": "simulated",
+          "confidence": "medium",
+          "confidence_rationale": "Synthetic review with explicit evidence limitations; not actual academic conclusions"
+        },
+        "rationale": "Simulated narrow interpretation of the accepted strength",
+        "limitations": []
+      },
+      {
+        "conclusion_id": "CON-002",
+        "research_question_reference": "RQ-AUTH",
+        "statement": "Synthetic password-enabled condition differs from the demonstration policy; exploitability is not established",
+        "finding_ids": [],
+        "entry_references": [
+          {
+            "entry_id": "W-001",
+            "binding": "0000000000000000000000000000000000000000000000000000000000000000"
+          }
+        ],
+        "reviewer": {
+          "reviewer_id": "SIMULATED-ACADEMIC-REVIEWER",
+          "reviewed_at": "2026-02-04T00:00:00+00:00",
+          "review_origin": "simulated",
+          "confidence": "medium",
+          "confidence_rationale": "Synthetic review with explicit evidence limitations; not actual academic conclusions"
+        },
+        "rationale": "Simulated narrow interpretation of the accepted mismatch",
+        "limitations": []
+      },
+      {
+        "conclusion_id": "CON-003",
+        "research_question_reference": "RQ-AUTH",
+        "statement": "Fabricated guidance and conditional threat illustrate additional review inputs, not actual publications or incidents",
+        "finding_ids": [],
+        "entry_references": [
+          {
+            "entry_id": "O-001",
+            "binding": "0000000000000000000000000000000000000000000000000000000000000000"
+          },
+          {
+            "entry_id": "T-001",
+            "binding": "0000000000000000000000000000000000000000000000000000000000000000"
+          }
+        ],
+        "reviewer": {
+          "reviewer_id": "SIMULATED-ACADEMIC-REVIEWER",
+          "reviewed_at": "2026-02-04T00:00:00+00:00",
+          "review_origin": "simulated",
+          "confidence": "medium",
+          "confidence_rationale": "Synthetic review with explicit evidence limitations; not actual academic conclusions"
+        },
+        "rationale": "Simulated external-factor interpretation with explicit exposure limitations",
+        "limitations": []
+      }
+    ],
+    "recommendations": [
+      {
+        "recommendation_id": "REC-001",
+        "title": "Synthetic applicable authentication-policy change proposal",
+        "action_description": "Request authorization to trial the approved alternative authentication setting on the synthetic password-enabled asset",
+        "entry_references": [
+          {
+            "entry_id": "W-001",
+            "binding": "0000000000000000000000000000000000000000000000000000000000000000"
+          }
+        ],
+        "reviewer": {
+          "reviewer_id": "SIMULATED-ACADEMIC-REVIEWER",
+          "reviewed_at": "2026-02-04T00:00:00+00:00",
+          "review_origin": "simulated",
+          "confidence": "medium",
+          "confidence_rationale": "Synthetic review with explicit evidence limitations; not actual academic conclusions"
+        },
+        "expected_risk_impact": "high",
+        "impact_rationale": "Expected reduction of the policy-identified password exposure, not measured risk reduction",
+        "implementation_effort": "medium",
+        "effort_rationale": "Access continuity, rollback and independent verification require planning",
+        "responsible_owner": "SIMULATED-LAB-OWNER",
+        "verification_date": "2027-01-15",
+        "success_metric": "Independently observed control state",
+        "success_target": "Independent effective password_authentication=false with intended service and approved alternative still verified",
+        "verification_method": "Acquire, preserve, normalize and independently review a new authorized control observation",
+        "prerequisites": [
+          "Separate supervisor authorization and real policy approval"
+        ],
+        "limitations": [
+          "No action implemented"
+        ]
+      },
+      {
+        "recommendation_id": "REC-002",
+        "title": "Synthetic guidance applicability exercise",
+        "action_description": "Request a controlled evaluation of the hypothetical external guidance against the reviewed synthetic control",
+        "entry_references": [
+          {
+            "entry_id": "O-001",
+            "binding": "0000000000000000000000000000000000000000000000000000000000000000"
+          }
+        ],
+        "reviewer": {
+          "reviewer_id": "SIMULATED-ACADEMIC-REVIEWER",
+          "reviewed_at": "2026-02-04T00:00:00+00:00",
+          "review_origin": "simulated",
+          "confidence": "medium",
+          "confidence_rationale": "Synthetic review with explicit evidence limitations; not actual academic conclusions"
+        },
+        "expected_risk_impact": "medium",
+        "impact_rationale": "Expected reduction of uncertainty in this specific control, not measured effectiveness",
+        "implementation_effort": "low",
+        "effort_rationale": "Simulated narrow repeat of an already documented procedure",
+        "responsible_owner": "SIMULATED-LAB-OWNER",
+        "verification_date": "2027-01-15",
+        "success_metric": "Reviewed applicability and independently verified exercise result",
+        "success_target": "Documented exercise meets its approved acceptance conditions with limitations recorded",
+        "verification_method": "Acquire, preserve, normalize and independently review a new authorized control observation",
+        "prerequisites": [
+          "Separate supervisor authorization and real policy approval"
+        ],
+        "limitations": [
+          "No action implemented"
+        ]
+      }
+    ],
+    "prioritization": {
+      "review_id": "PRIORITY-001",
+      "reviewer": {
+        "reviewer_id": "SIMULATED-ACADEMIC-REVIEWER",
+        "reviewed_at": "2026-02-04T00:00:00+00:00",
+        "review_origin": "simulated",
+        "confidence": "medium",
+        "confidence_rationale": "Synthetic review with explicit evidence limitations; not actual academic conclusions"
+      },
+      "assignments": [
+        {
+          "recommendation_id": "REC-001",
+          "recommendation_binding": "0000000000000000000000000000000000000000000000000000000000000000",
+          "priority": 1,
+          "rationale": "Explicit relative judgment: control verification before exercise"
+        },
+        {
+          "recommendation_id": "REC-002",
+          "recommendation_binding": "0000000000000000000000000000000000000000000000000000000000000000",
+          "priority": 2,
+          "rationale": "Explicit relative judgment: control verification before exercise"
+        }
+      ],
+      "relative_order_rationale": "Verify the foundational control before the dependent exercise; compare expected impact, effort and confidence without a score"
+    },
+    "requested_decision": {
+      "decision_id": "DECISION-001",
+      "decision_statement": "Request approval for the synthetic highest-priority action; approval not granted",
+      "requested_from": "SIMULATED-SYSTEM-OWNER",
+      "recommendation_ids": [
+        "REC-001"
+      ],
+      "prioritization_review_id": "PRIORITY-001",
+      "prioritization_binding": "0000000000000000000000000000000000000000000000000000000000000000",
+      "decision_rationale": "Control verification precedes dependent exercises",
+      "expected_outcome": "Expected better evidence, not a demonstrated security improvement",
+      "verification_plan": "Use the recommendation's dated independent verification plan and measurable target",
+      "reviewer": {
+        "reviewer_id": "SIMULATED-ACADEMIC-REVIEWER",
+        "reviewed_at": "2026-02-04T00:00:00+00:00",
+        "review_origin": "simulated",
+        "confidence": "medium",
+        "confidence_rationale": "Synthetic review with explicit evidence limitations; not actual academic conclusions"
+      }
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "asset_id": "LAB-01",
+  "service": "ssh",
+  "report_type": "authentication_control_status",
+  "controls": {
+    "service_active": false
+  },
+  "evidence_origin": "synthetic"
+}

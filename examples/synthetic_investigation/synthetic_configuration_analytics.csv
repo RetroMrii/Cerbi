@@ -1,0 +1,21 @@
+control_id,value,value_type,asset_id,service,timestamp,value_scope,context
+service_active,false,bool,SYNTH-UNUSED,ssh,2026-02-01T00:00:00Z,effective,Synthetic service query
+service_intended,false,bool,SYNTH-UNUSED,ssh,2026-02-01T00:00:00Z,reported,Synthetic explicit unused-service intention
+alternative_authentication_approved,true,bool,SYNTH-UNUSED,ssh,2026-02-01T00:00:00Z,reported,Synthetic submitted alternative policy
+password_authentication,false,bool,SYNTH-UNUSED,ssh,2026-02-01T00:00:00Z,effective,Synthetic effective configuration
+service_active,true,bool,SYNTH-ACTIVE,ssh,2026-02-01T00:00:00Z,effective,Synthetic service query
+service_intended,true,bool,SYNTH-ACTIVE,ssh,2026-02-01T00:00:00Z,reported,Synthetic explicit intended-service statement
+alternative_authentication_approved,true,bool,SYNTH-ACTIVE,ssh,2026-02-01T00:00:00Z,reported,Synthetic submitted alternative policy
+password_authentication,false,bool,SYNTH-ACTIVE,ssh,2026-02-01T00:00:00Z,effective,Synthetic effective configuration
+service_active,true,bool,SYNTH-PASSWORD-ENABLED,ssh,2026-02-01T00:00:00Z,effective,Synthetic service query
+service_intended,true,bool,SYNTH-PASSWORD-ENABLED,ssh,2026-02-01T00:00:00Z,reported,Synthetic explicit intended-service statement
+alternative_authentication_approved,true,bool,SYNTH-PASSWORD-ENABLED,ssh,2026-02-01T00:00:00Z,reported,Synthetic submitted alternative policy
+password_authentication,true,bool,SYNTH-PASSWORD-ENABLED,ssh,2026-02-01T00:00:00Z,effective,Synthetic effective configuration
+service_active,true,bool,SYNTH-CONFLICT,ssh,2026-02-01T00:00:00Z,effective,Synthetic service query
+service_intended,true,bool,SYNTH-CONFLICT,ssh,2026-02-01T00:00:00Z,reported,Synthetic explicit intended-service statement
+alternative_authentication_approved,true,bool,SYNTH-CONFLICT,ssh,2026-02-01T00:00:00Z,reported,Synthetic submitted alternative policy
+password_authentication,false,bool,SYNTH-CONFLICT,ssh,2026-02-01T00:00:00Z,effective,Synthetic first submitted state
+password_authentication,true,bool,SYNTH-CONFLICT,ssh,2026-02-01T00:00:00Z,effective,Synthetic conflicting submitted state
+service_active,true,bool,SYNTH-UNKNOWN-APPLICABILITY,ssh,2026-02-01T00:00:00Z,effective,Synthetic service query without intention evidence
+password_authentication,false,bool,SYNTH-UNKNOWN-APPLICABILITY,ssh,2026-02-01T00:00:00Z,effective,Synthetic state without applicability evidence
+journal_persistence,true,bool,SYNTH-JOURNAL,journald,2026-02-01T00:00:00Z,effective,Synthetic persistence query does not establish monitoring completeness

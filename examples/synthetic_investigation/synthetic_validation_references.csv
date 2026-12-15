@@ -1,0 +1,7 @@
+reference_id,basis,outcome,asset_id,service,timestamp,username,description
+synthetic-independent-attempt-1,independently_observed,failure,SYNTH-ANALYTICS-01,ssh,2026-01-01T00:00:00Z,demo,Simulated separate exercise observer attempt 1; not a copied journal export
+synthetic-independent-attempt-2,independently_observed,failure,SYNTH-ANALYTICS-01,ssh,2026-01-01T00:01:00Z,demo,Simulated separate exercise observer attempt 2
+synthetic-independent-attempt-3,independently_observed,failure,SYNTH-ANALYTICS-01,ssh,2026-01-01T00:02:00Z,demo,Simulated separate exercise observer attempt 3
+synthetic-independent-attempt-4,independently_observed,failure,SYNTH-ANALYTICS-01,ssh,2026-01-01T00:03:00Z,demo,Simulated separate exercise observer attempt 4
+synthetic-independent-attempt-5,independently_observed,failure,SYNTH-ANALYTICS-01,ssh,2026-01-01T00:03:00Z,demo,Simulated separate exercise observer distinct attempt 5 at same recorded second
+synthetic-independent-attempt-6,independently_observed,success,SYNTH-ANALYTICS-01,ssh,2026-01-01T00:04:00Z,demo,Simulated separate exercise observer successful attempt 6

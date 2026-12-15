@@ -1,0 +1,5 @@
+control_id,value,value_type,asset_id,service,timestamp,value_scope,context
+service_active,false,bool,SYNTH-LAB-01,ssh,2026-01-02T03:04:05Z,effective,Synthetic service query
+password_authentication,true,bool,SYNTH-LAB-01,ssh,2026-01-02T03:04:05Z,configured,Synthetic configuration file
+retry_limit,0,int,SYNTH-LAB-01,ssh,2026-01-02T03:04:05Z,reported,Synthetic report
+journal_persistence,,string,SYNTH-LAB-01,journald,2026-01-02T03:04:05Z,unknown,Synthetic missing value

@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "submission": [
+    {
+      "policy_id": "DEMO-STRENGTH", "version": "1", "category": "strength", "service": "ssh",
+      "authority": "demonstration", "authority_reference": "SYNTHETIC-POLICY-ONLY",
+      "security_relevance": "Synthetic approved-alternative scenario: disabled password authentication may reduce password-based access exposure.",
+      "authority_review_rationale": "Simulated policy review for engineering demonstration, not investigation approval.",
+      "authority_reviewed": true, "criterion_id": "DEMO-SSH-PASSWORD", "criterion_version": "1",
+      "requires_active_service": false, "requires_exposure": false, "limitations": ["Demonstration policy only"]
+    },
+    {
+      "policy_id": "DEMO-WEAKNESS", "version": "1", "category": "weakness", "service": "ssh",
+      "authority": "demonstration", "authority_reference": "SYNTHETIC-POLICY-ONLY",
+      "security_relevance": "Synthetic approved-alternative scenario: enabled password authentication differs from the applicable protective criterion.",
+      "authority_review_rationale": "Simulated policy review, not proof of exploitability or actual policy approval.",
+      "authority_reviewed": true, "criterion_id": "DEMO-SSH-PASSWORD", "criterion_version": "1",
+      "requires_active_service": false, "requires_exposure": false, "limitations": ["Demonstration policy only"]
+    },
+    {
+      "policy_id": "DEMO-OPPORTUNITY", "version": "1", "category": "opportunity", "service": "ssh",
+      "authority": "demonstration", "authority_reference": "SYNTHETIC-POLICY-ONLY",
+      "security_relevance": "A reviewed applicable external guidance resource can inform a separately authorized laboratory exercise.",
+      "authority_review_rationale": "Simulated external-factor classification methodology.",
+      "authority_reviewed": true, "criterion_id": null, "criterion_version": null,
+      "requires_active_service": false, "requires_exposure": false, "limitations": ["Fabricated publication and demonstration policy"]
+    },
+    {
+      "policy_id": "DEMO-THREAT", "version": "1", "category": "threat", "service": "ssh",
+      "authority": "demonstration", "authority_reference": "SYNTHETIC-POLICY-ONLY",
+      "security_relevance": "A reviewed adverse remote-authentication factor requires verified current activity and exposure or an explicitly conditional scenario.",
+      "authority_review_rationale": "Simulated external-factor classification methodology.",
+      "authority_reviewed": true, "criterion_id": null, "criterion_version": null,
+      "requires_active_service": true, "requires_exposure": true, "limitations": ["No actual attack established"]
+    }
+  ]
+}

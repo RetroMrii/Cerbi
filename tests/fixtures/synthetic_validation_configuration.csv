@@ -1,0 +1,10 @@
+control_id,value,value_type,asset_id,service,timestamp,value_scope,context
+service_active,true,bool,SYNTH-ACTIVE,ssh,2026-02-01T00:00:00Z,effective,Simulated independent second collection method; not an export of primary data
+service_intended,true,bool,SYNTH-ACTIVE,ssh,2026-02-01T00:00:00Z,reported,Simulated independently checked intention record
+alternative_authentication_approved,true,bool,SYNTH-ACTIVE,ssh,2026-02-01T00:00:00Z,reported,Simulated independently checked approval record
+password_authentication,false,bool,SYNTH-ACTIVE,ssh,2026-02-01T00:00:00Z,effective,Simulated independently checked effective authentication state
+service_active,true,bool,SYNTH-PASSWORD-ENABLED,ssh,2026-02-01T00:00:00Z,effective,Simulated independent second collection method
+service_intended,true,bool,SYNTH-PASSWORD-ENABLED,ssh,2026-02-01T00:00:00Z,reported,Simulated independently checked intention record
+alternative_authentication_approved,true,bool,SYNTH-PASSWORD-ENABLED,ssh,2026-02-01T00:00:00Z,reported,Simulated independently checked approval record
+password_authentication,true,bool,SYNTH-PASSWORD-ENABLED,ssh,2026-02-01T00:00:00Z,effective,Simulated independently checked effective authentication state
+journal_persistence,true,bool,SYNTH-JOURNAL,journald,2026-02-01T00:00:00Z,effective,Simulated independent persistence query

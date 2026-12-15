@@ -1,0 +1,20 @@
+[
+  {
+    "claim_id": "SYNTHETIC-GUIDANCE-CLAIM",
+    "claim_text": "Fabricated external resource example: a hypothetical authentication review guide could inform a controlled hardening exercise.",
+    "publication_reference": "SYNTHETIC-PUBLICATION-OPPORTUNITY-2026; fabricated, no real publisher or citation",
+    "topic": "Synthetic external authentication guidance",
+    "publication_date": "2026-02-01",
+    "service": "ssh",
+    "applicability_limitations": ["Entirely fabricated engineering example", "Suitability and benefit are not demonstrated"]
+  },
+  {
+    "claim_id": "SYNTHETIC-ADVERSE-CLAIM",
+    "claim_text": "Fabricated external adverse-factor example: hypothetical credential guessing could affect a future exposed password-enabled SSH service.",
+    "publication_reference": "SYNTHETIC-PUBLICATION-THREAT-2026; fabricated, no real incident or citation",
+    "topic": "Synthetic conditional remote authentication threat",
+    "publication_date": "2026-02-01",
+    "service": "ssh",
+    "applicability_limitations": ["No actual attack or current network exposure is established", "Conditional future scenario only"]
+  }
+]

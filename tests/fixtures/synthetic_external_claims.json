@@ -1,0 +1,18 @@
+[
+  {
+    "claim_id": "synthetic-claim-1",
+    "claim_text": "Fabricated parser example: the fictional document describes an authentication logging option.",
+    "topic": "authentication logging",
+    "service": "ssh",
+    "publication_reference": "Synthetic publication placeholder, section Example; not a real citation",
+    "publication_date": "2026-01-02",
+    "applicability_limitations": ["Synthetic input only", "No actual publication or applicability has been verified"]
+  },
+  {
+    "claim_id": "synthetic-claim-2",
+    "claim_text": "Fabricated parser example with unknown publication date.",
+    "publication_reference": "Synthetic publication placeholder, second example; not a real citation",
+    "publication_date": null,
+    "applicability_limitations": ["Test fixture, not external security evidence"]
+  }
+]

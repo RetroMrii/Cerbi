@@ -1,0 +1,310 @@
+{
+  "schema_version": 1,
+  "investigation": {
+    "investigation_id": "SYNTH-PIPELINE",
+    "research_question": "Which authentication control should be prioritized in this synthetic demonstration?",
+    "boundary": {
+      "investigation_id": "SYNTH-PIPELINE",
+      "system_name": "Synthetic Linux authentication laboratory",
+      "description": "Only the fabricated authentication service and controls, not Cerbi or the development team",
+      "asset_ids": [
+        "SYNTH-ACTIVE",
+        "SYNTH-PASSWORD-ENABLED",
+        "SYNTH-CONFLICT",
+        "SYNTH-ANALYTICS-01"
+      ],
+      "services": [
+        "ssh"
+      ],
+      "demonstration_only": true
+    },
+    "interval": null,
+    "sources": [
+      {
+        "source": {
+          "source_id": "E9511",
+          "name": "Synthetic CLI evidence",
+          "source_type": "journal_v1",
+          "location": "synthetic_auth_analytics.jsonl",
+          "origin": "synthetic",
+          "acquisition_method": "local",
+          "publisher": null,
+          "report_date": null,
+          "limitations": [
+            "Fabricated engineering example, no actual laboratory evidence or publication"
+          ]
+        },
+        "directory": false,
+        "approved": true,
+        "source_schema": "journal_v1",
+        "input_format": null
+      },
+      {
+        "source": {
+          "source_id": "E9512",
+          "name": "Synthetic CLI evidence",
+          "source_type": "lab_reference_v1",
+          "location": "synthetic_validation_references.csv",
+          "origin": "synthetic",
+          "acquisition_method": "local",
+          "publisher": null,
+          "report_date": null,
+          "limitations": [
+            "Fabricated engineering example, no actual laboratory evidence or publication"
+          ]
+        },
+        "directory": false,
+        "approved": true,
+        "source_schema": "lab_reference_v1",
+        "input_format": null
+      },
+      {
+        "source": {
+          "source_id": "E9513",
+          "name": "Synthetic CLI evidence",
+          "source_type": "configuration_v1",
+          "location": "synthetic_configuration_analytics.csv",
+          "origin": "synthetic",
+          "acquisition_method": "local",
+          "publisher": null,
+          "report_date": null,
+          "limitations": [
+            "Fabricated engineering example, no actual laboratory evidence or publication"
+          ]
+        },
+        "directory": false,
+        "approved": true,
+        "source_schema": "configuration_v1",
+        "input_format": null
+      },
+      {
+        "source": {
+          "source_id": "E9514",
+          "name": "Synthetic CLI evidence",
+          "source_type": "configuration_v1",
+          "location": "synthetic_validation_configuration.csv",
+          "origin": "synthetic",
+          "acquisition_method": "local",
+          "publisher": null,
+          "report_date": null,
+          "limitations": [
+            "Fabricated engineering example, no actual laboratory evidence or publication"
+          ]
+        },
+        "directory": false,
+        "approved": true,
+        "source_schema": "configuration_v1",
+        "input_format": null
+      },
+      {
+        "source": {
+          "source_id": "E9611",
+          "name": "Synthetic CLI evidence",
+          "source_type": "external_claims_v1",
+          "location": "synthetic_swot_claims.json",
+          "origin": "synthetic",
+          "acquisition_method": "local",
+          "publisher": null,
+          "report_date": null,
+          "limitations": [
+            "Fabricated engineering example, no actual laboratory evidence or publication"
+          ]
+        },
+        "directory": false,
+        "approved": true,
+        "source_schema": "external_claims_v1",
+        "input_format": null
+      }
+    ],
+    "authentication": {
+      "failure_threshold": 5,
+      "failure_window": 600000000,
+      "follow_up_window": 300000000
+    },
+    "criteria": [
+      {
+        "criterion_id": "DEMO-SSH-UNUSED",
+        "criterion_version": "1",
+        "control_id": "service_active",
+        "service": "ssh",
+        "title": "Intentionally unused SSH service",
+        "description": "Compare effective service activity with an explicit unused-service intention.",
+        "expected_value": false,
+        "acceptable_scopes": [
+          "effective"
+        ],
+        "rationale": "This demonstration expects an intentionally unused SSH service to be inactive.",
+        "authority": "demonstration",
+        "applicability": [
+          {
+            "control_id": "service_intended",
+            "expected_value": false,
+            "acceptable_scopes": [
+              "reported"
+            ]
+          }
+        ],
+        "comparison_operator": "equals",
+        "authority_reference": null,
+        "require_timestamp": true,
+        "max_evidence_age": null,
+        "limitations": [
+          "Synthetic demonstration policy; not a validated security standard or investigation finding."
+        ]
+      },
+      {
+        "criterion_id": "DEMO-SSH-PASSWORD",
+        "criterion_version": "1",
+        "control_id": "password_authentication",
+        "service": "ssh",
+        "title": "Alternative SSH authentication policy",
+        "description": "Compare effective password authentication with the supplied alternative-authentication policy.",
+        "expected_value": false,
+        "acceptable_scopes": [
+          "effective"
+        ],
+        "rationale": "This demonstration disables passwords only for active, intended SSH with an explicitly approved alternative.",
+        "authority": "demonstration",
+        "applicability": [
+          {
+            "control_id": "service_active",
+            "expected_value": true,
+            "acceptable_scopes": [
+              "effective"
+            ]
+          },
+          {
+            "control_id": "service_intended",
+            "expected_value": true,
+            "acceptable_scopes": [
+              "reported"
+            ]
+          },
+          {
+            "control_id": "alternative_authentication_approved",
+            "expected_value": true,
+            "acceptable_scopes": [
+              "reported"
+            ]
+          }
+        ],
+        "comparison_operator": "equals",
+        "authority_reference": null,
+        "require_timestamp": true,
+        "max_evidence_age": null,
+        "limitations": [
+          "Synthetic demonstration policy; not a validated security standard or investigation finding."
+        ]
+      },
+      {
+        "criterion_id": "DEMO-JOURNAL-PERSISTENCE",
+        "criterion_version": "1",
+        "control_id": "journal_persistence",
+        "service": "journald",
+        "title": "Journal persistence condition",
+        "description": "Compare the supplied effective journal persistence state with this demonstration requirement.",
+        "expected_value": true,
+        "acceptable_scopes": [
+          "effective"
+        ],
+        "rationale": "This example requests persistence; it makes no claim about monitoring completeness.",
+        "authority": "demonstration",
+        "applicability": [],
+        "comparison_operator": "equals",
+        "authority_reference": null,
+        "require_timestamp": true,
+        "max_evidence_age": null,
+        "limitations": [
+          "Synthetic demonstration policy; not a validated security standard or investigation finding."
+        ]
+      }
+    ],
+    "targets": [],
+    "reference_time": null,
+    "classification_policies": [
+      {
+        "policy_id": "DEMO-OPPORTUNITY",
+        "version": "1",
+        "category": "opportunity",
+        "service": "ssh",
+        "authority": "demonstration",
+        "authority_reference": "SYNTHETIC-POLICY-ONLY",
+        "security_relevance": "A reviewed applicable external guidance resource can inform a separately authorized laboratory exercise.",
+        "authority_review_rationale": "Simulated external-factor classification methodology.",
+        "authority_reviewed": true,
+        "criterion_id": null,
+        "criterion_version": null,
+        "requires_active_service": false,
+        "requires_exposure": false,
+        "limitations": [
+          "Fabricated publication and demonstration policy"
+        ]
+      },
+      {
+        "policy_id": "DEMO-STRENGTH",
+        "version": "1",
+        "category": "strength",
+        "service": "ssh",
+        "authority": "demonstration",
+        "authority_reference": "SYNTHETIC-POLICY-ONLY",
+        "security_relevance": "Synthetic approved-alternative scenario: disabled password authentication may reduce password-based access exposure.",
+        "authority_review_rationale": "Simulated policy review for engineering demonstration, not investigation approval.",
+        "authority_reviewed": true,
+        "criterion_id": "DEMO-SSH-PASSWORD",
+        "criterion_version": "1",
+        "requires_active_service": false,
+        "requires_exposure": false,
+        "limitations": [
+          "Demonstration policy only"
+        ]
+      },
+      {
+        "policy_id": "DEMO-THREAT",
+        "version": "1",
+        "category": "threat",
+        "service": "ssh",
+        "authority": "demonstration",
+        "authority_reference": "SYNTHETIC-POLICY-ONLY",
+        "security_relevance": "A reviewed adverse remote-authentication factor requires verified current activity and exposure or an explicitly conditional scenario.",
+        "authority_review_rationale": "Simulated external-factor classification methodology.",
+        "authority_reviewed": true,
+        "criterion_id": null,
+        "criterion_version": null,
+        "requires_active_service": true,
+        "requires_exposure": true,
+        "limitations": [
+          "No actual attack established"
+        ]
+      },
+      {
+        "policy_id": "DEMO-WEAKNESS",
+        "version": "1",
+        "category": "weakness",
+        "service": "ssh",
+        "authority": "demonstration",
+        "authority_reference": "SYNTHETIC-POLICY-ONLY",
+        "security_relevance": "Synthetic approved-alternative scenario: enabled password authentication differs from the applicable protective criterion.",
+        "authority_review_rationale": "Simulated policy review, not proof of exploitability or actual policy approval.",
+        "authority_reviewed": true,
+        "criterion_id": "DEMO-SSH-PASSWORD",
+        "criterion_version": "1",
+        "requires_active_service": false,
+        "requires_exposure": false,
+        "limitations": [
+          "Demonstration policy only"
+        ]
+      }
+    ],
+    "acquisition_limits": {
+      "max_artifact_size": 26214400,
+      "connect_timeout": 5.0,
+      "read_timeout": 30.0
+    },
+    "quadrant_explanations": {
+      "strength": "Synthetic examples cannot satisfy the actual academic target; real independently reviewed evidence is missing.",
+      "weakness": "Synthetic examples cannot satisfy the actual academic target; real independently reviewed evidence is missing.",
+      "opportunity": "Synthetic examples cannot satisfy the actual academic target; real independently reviewed evidence is missing.",
+      "threat": "Synthetic examples cannot satisfy the actual academic target; real independently reviewed evidence is missing."
+    }
+  }
+}

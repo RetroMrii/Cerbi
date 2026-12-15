@@ -1,0 +1,413 @@
+{
+  "schema_version": 1,
+  "submission": {
+    "comparisons": [
+      {
+        "comparison_id": "CMP-001",
+        "observation_reference": {
+          "investigation_id": "SYNTH-PIPELINE",
+          "analysis_run_id": "demo-auth",
+          "observation_category": "authentication",
+          "observation_id": "OBS-002"
+        },
+        "snapshot": "0000000000000000000000000000000000000000000000000000000000000000",
+        "primary_record_id": "E9511-A001-R0001",
+        "independent_record_id": "E9512-A001-R0001",
+        "verification_method": "Simulated separate observation method and exercise context check",
+        "independent": true,
+        "independence_rationale": "Simulated separate observer and collection process; not inferred from source IDs",
+        "tolerance": null,
+        "temporal_rationale": null,
+        "origin_rationale": null,
+        "reuse_rationale": null
+      },
+      {
+        "comparison_id": "CMP-002",
+        "observation_reference": {
+          "investigation_id": "SYNTH-PIPELINE",
+          "analysis_run_id": "demo-auth",
+          "observation_category": "authentication",
+          "observation_id": "OBS-002"
+        },
+        "snapshot": "0000000000000000000000000000000000000000000000000000000000000000",
+        "primary_record_id": "E9511-A001-R0003",
+        "independent_record_id": "E9512-A001-R0002",
+        "verification_method": "Simulated separate observation method and exercise context check",
+        "independent": true,
+        "independence_rationale": "Simulated separate observer and collection process; not inferred from source IDs",
+        "tolerance": null,
+        "temporal_rationale": null,
+        "origin_rationale": null,
+        "reuse_rationale": null
+      },
+      {
+        "comparison_id": "CMP-003",
+        "observation_reference": {
+          "investigation_id": "SYNTH-PIPELINE",
+          "analysis_run_id": "demo-auth",
+          "observation_category": "authentication",
+          "observation_id": "OBS-002"
+        },
+        "snapshot": "0000000000000000000000000000000000000000000000000000000000000000",
+        "primary_record_id": "E9511-A001-R0004",
+        "independent_record_id": "E9512-A001-R0003",
+        "verification_method": "Simulated separate observation method and exercise context check",
+        "independent": true,
+        "independence_rationale": "Simulated separate observer and collection process; not inferred from source IDs",
+        "tolerance": null,
+        "temporal_rationale": null,
+        "origin_rationale": null,
+        "reuse_rationale": null
+      },
+      {
+        "comparison_id": "CMP-004",
+        "observation_reference": {
+          "investigation_id": "SYNTH-PIPELINE",
+          "analysis_run_id": "demo-auth",
+          "observation_category": "authentication",
+          "observation_id": "OBS-002"
+        },
+        "snapshot": "0000000000000000000000000000000000000000000000000000000000000000",
+        "primary_record_id": "E9511-A001-R0005",
+        "independent_record_id": "E9512-A001-R0004",
+        "verification_method": "Simulated separate observation method and exercise context check",
+        "independent": true,
+        "independence_rationale": "Simulated separate observer and collection process; not inferred from source IDs",
+        "tolerance": null,
+        "temporal_rationale": null,
+        "origin_rationale": null,
+        "reuse_rationale": null
+      },
+      {
+        "comparison_id": "CMP-005",
+        "observation_reference": {
+          "investigation_id": "SYNTH-PIPELINE",
+          "analysis_run_id": "demo-auth",
+          "observation_category": "authentication",
+          "observation_id": "OBS-002"
+        },
+        "snapshot": "0000000000000000000000000000000000000000000000000000000000000000",
+        "primary_record_id": "E9511-A001-R0006",
+        "independent_record_id": "E9512-A001-R0005",
+        "verification_method": "Simulated separate observation method and exercise context check",
+        "independent": true,
+        "independence_rationale": "Simulated separate observer and collection process; not inferred from source IDs",
+        "tolerance": null,
+        "temporal_rationale": null,
+        "origin_rationale": null,
+        "reuse_rationale": null
+      },
+      {
+        "comparison_id": "CMP-006",
+        "observation_reference": {
+          "investigation_id": "SYNTH-PIPELINE",
+          "analysis_run_id": "demo-auth",
+          "observation_category": "authentication",
+          "observation_id": "OBS-002"
+        },
+        "snapshot": "0000000000000000000000000000000000000000000000000000000000000000",
+        "primary_record_id": "E9511-A001-R0007",
+        "independent_record_id": "E9512-A001-R0006",
+        "verification_method": "Simulated separate observation method and exercise context check",
+        "independent": true,
+        "independence_rationale": "Simulated separate observer and collection process; not inferred from source IDs",
+        "tolerance": null,
+        "temporal_rationale": null,
+        "origin_rationale": null,
+        "reuse_rationale": null
+      },
+      {
+        "comparison_id": "CMP-007",
+        "observation_reference": {
+          "investigation_id": "SYNTH-PIPELINE",
+          "analysis_run_id": "demo-control",
+          "observation_category": "configuration_assessment",
+          "observation_id": "OBS-CFG-002"
+        },
+        "snapshot": "0000000000000000000000000000000000000000000000000000000000000000",
+        "primary_record_id": "E9513-A001-R0005",
+        "independent_record_id": "E9514-A001-R0001",
+        "verification_method": "Simulated separate observation method and exercise context check",
+        "independent": true,
+        "independence_rationale": "Simulated separate observer and collection process; not inferred from source IDs",
+        "tolerance": null,
+        "temporal_rationale": null,
+        "origin_rationale": null,
+        "reuse_rationale": null
+      },
+      {
+        "comparison_id": "CMP-008",
+        "observation_reference": {
+          "investigation_id": "SYNTH-PIPELINE",
+          "analysis_run_id": "demo-control",
+          "observation_category": "configuration_assessment",
+          "observation_id": "OBS-CFG-002"
+        },
+        "snapshot": "0000000000000000000000000000000000000000000000000000000000000000",
+        "primary_record_id": "E9513-A001-R0006",
+        "independent_record_id": "E9514-A001-R0002",
+        "verification_method": "Simulated separate observation method and exercise context check",
+        "independent": true,
+        "independence_rationale": "Simulated separate observer and collection process; not inferred from source IDs",
+        "tolerance": null,
+        "temporal_rationale": null,
+        "origin_rationale": null,
+        "reuse_rationale": null
+      },
+      {
+        "comparison_id": "CMP-009",
+        "observation_reference": {
+          "investigation_id": "SYNTH-PIPELINE",
+          "analysis_run_id": "demo-control",
+          "observation_category": "configuration_assessment",
+          "observation_id": "OBS-CFG-002"
+        },
+        "snapshot": "0000000000000000000000000000000000000000000000000000000000000000",
+        "primary_record_id": "E9513-A001-R0007",
+        "independent_record_id": "E9514-A001-R0003",
+        "verification_method": "Simulated separate observation method and exercise context check",
+        "independent": true,
+        "independence_rationale": "Simulated separate observer and collection process; not inferred from source IDs",
+        "tolerance": null,
+        "temporal_rationale": null,
+        "origin_rationale": null,
+        "reuse_rationale": null
+      },
+      {
+        "comparison_id": "CMP-010",
+        "observation_reference": {
+          "investigation_id": "SYNTH-PIPELINE",
+          "analysis_run_id": "demo-control",
+          "observation_category": "configuration_assessment",
+          "observation_id": "OBS-CFG-002"
+        },
+        "snapshot": "0000000000000000000000000000000000000000000000000000000000000000",
+        "primary_record_id": "E9513-A001-R0008",
+        "independent_record_id": "E9514-A001-R0004",
+        "verification_method": "Simulated separate observation method and exercise context check",
+        "independent": true,
+        "independence_rationale": "Simulated separate observer and collection process; not inferred from source IDs",
+        "tolerance": null,
+        "temporal_rationale": null,
+        "origin_rationale": null,
+        "reuse_rationale": null
+      },
+      {
+        "comparison_id": "CMP-011",
+        "observation_reference": {
+          "investigation_id": "SYNTH-PIPELINE",
+          "analysis_run_id": "demo-control",
+          "observation_category": "configuration_assessment",
+          "observation_id": "OBS-CFG-004"
+        },
+        "snapshot": "0000000000000000000000000000000000000000000000000000000000000000",
+        "primary_record_id": "E9513-A001-R0009",
+        "independent_record_id": "E9514-A001-R0005",
+        "verification_method": "Simulated separate observation method and exercise context check",
+        "independent": true,
+        "independence_rationale": "Simulated separate observer and collection process; not inferred from source IDs",
+        "tolerance": null,
+        "temporal_rationale": null,
+        "origin_rationale": null,
+        "reuse_rationale": null
+      },
+      {
+        "comparison_id": "CMP-012",
+        "observation_reference": {
+          "investigation_id": "SYNTH-PIPELINE",
+          "analysis_run_id": "demo-control",
+          "observation_category": "configuration_assessment",
+          "observation_id": "OBS-CFG-004"
+        },
+        "snapshot": "0000000000000000000000000000000000000000000000000000000000000000",
+        "primary_record_id": "E9513-A001-R0010",
+        "independent_record_id": "E9514-A001-R0006",
+        "verification_method": "Simulated separate observation method and exercise context check",
+        "independent": true,
+        "independence_rationale": "Simulated separate observer and collection process; not inferred from source IDs",
+        "tolerance": null,
+        "temporal_rationale": null,
+        "origin_rationale": null,
+        "reuse_rationale": null
+      },
+      {
+        "comparison_id": "CMP-013",
+        "observation_reference": {
+          "investigation_id": "SYNTH-PIPELINE",
+          "analysis_run_id": "demo-control",
+          "observation_category": "configuration_assessment",
+          "observation_id": "OBS-CFG-004"
+        },
+        "snapshot": "0000000000000000000000000000000000000000000000000000000000000000",
+        "primary_record_id": "E9513-A001-R0011",
+        "independent_record_id": "E9514-A001-R0007",
+        "verification_method": "Simulated separate observation method and exercise context check",
+        "independent": true,
+        "independence_rationale": "Simulated separate observer and collection process; not inferred from source IDs",
+        "tolerance": null,
+        "temporal_rationale": null,
+        "origin_rationale": null,
+        "reuse_rationale": null
+      },
+      {
+        "comparison_id": "CMP-014",
+        "observation_reference": {
+          "investigation_id": "SYNTH-PIPELINE",
+          "analysis_run_id": "demo-control",
+          "observation_category": "configuration_assessment",
+          "observation_id": "OBS-CFG-004"
+        },
+        "snapshot": "0000000000000000000000000000000000000000000000000000000000000000",
+        "primary_record_id": "E9513-A001-R0012",
+        "independent_record_id": "E9514-A001-R0008",
+        "verification_method": "Simulated separate observation method and exercise context check",
+        "independent": true,
+        "independence_rationale": "Simulated separate observer and collection process; not inferred from source IDs",
+        "tolerance": null,
+        "temporal_rationale": null,
+        "origin_rationale": null,
+        "reuse_rationale": null
+      }
+    ],
+    "decisions": [
+      {
+        "validation_id": "VAL-001",
+        "observation_reference": {
+          "investigation_id": "SYNTH-PIPELINE",
+          "analysis_run_id": "demo-auth",
+          "observation_category": "authentication",
+          "observation_id": "OBS-002"
+        },
+        "snapshot": "0000000000000000000000000000000000000000000000000000000000000000",
+        "reviewer_id": "SIMULATED-REVIEWER",
+        "reviewed_at": "2026-02-03T00:00:00+00:00",
+        "status": "confirmed",
+        "verification_method": "Simulated review of every supporting fact and prerequisite",
+        "comparison_ids": [
+          "CMP-001",
+          "CMP-002",
+          "CMP-003",
+          "CMP-004",
+          "CMP-005",
+          "CMP-006"
+        ],
+        "decision_rationale": "Accept only the documented analytical proposition, not exploitability or attack attribution",
+        "coverage_rationale": "Every primary record and applicability prerequisite has a separately selected observed counterpart",
+        "confidence": "medium",
+        "confidence_rationale": "Synthetic relevant corroboration with explicit methodology limitations",
+        "review_origin": "simulated",
+        "discrepancies": [],
+        "limitations": [
+          "Entirely simulated engineering example"
+        ],
+        "significant": true,
+        "significance_rationale": "Demonstration relevant to authentication research",
+        "supersedes": null
+      },
+      {
+        "validation_id": "VAL-002",
+        "observation_reference": {
+          "investigation_id": "SYNTH-PIPELINE",
+          "analysis_run_id": "demo-control",
+          "observation_category": "configuration_assessment",
+          "observation_id": "OBS-CFG-002"
+        },
+        "snapshot": "0000000000000000000000000000000000000000000000000000000000000000",
+        "reviewer_id": "SIMULATED-REVIEWER",
+        "reviewed_at": "2026-02-03T00:00:00+00:00",
+        "status": "confirmed",
+        "verification_method": "Simulated review of every supporting fact and prerequisite",
+        "comparison_ids": [
+          "CMP-007",
+          "CMP-008",
+          "CMP-009",
+          "CMP-010"
+        ],
+        "decision_rationale": "Accept only the documented analytical proposition, not exploitability or attack attribution",
+        "coverage_rationale": "Every primary record and applicability prerequisite has a separately selected observed counterpart",
+        "confidence": "medium",
+        "confidence_rationale": "Synthetic relevant corroboration with explicit methodology limitations",
+        "review_origin": "simulated",
+        "discrepancies": [],
+        "limitations": [
+          "Entirely simulated engineering example"
+        ],
+        "significant": true,
+        "significance_rationale": "Demonstration relevant to authentication research",
+        "supersedes": null
+      },
+      {
+        "validation_id": "VAL-004",
+        "observation_reference": {
+          "investigation_id": "SYNTH-PIPELINE",
+          "analysis_run_id": "demo-control",
+          "observation_category": "configuration_assessment",
+          "observation_id": "OBS-CFG-003"
+        },
+        "snapshot": "0000000000000000000000000000000000000000000000000000000000000000",
+        "reviewer_id": "SIMULATED-REVIEWER",
+        "reviewed_at": "2026-02-02T00:00:00+00:00",
+        "status": "inconclusive",
+        "verification_method": "Simulated review of every supporting fact and prerequisite",
+        "comparison_ids": [],
+        "decision_rationale": "Accept only the documented analytical proposition, not exploitability or attack attribution",
+        "coverage_rationale": "Every primary record and applicability prerequisite has a separately selected observed counterpart",
+        "confidence": "low",
+        "confidence_rationale": "Synthetic relevant corroboration with explicit methodology limitations",
+        "review_origin": "simulated",
+        "discrepancies": [
+          {
+            "description": "Synthetic conflicting primary control reports require independent resolution",
+            "record_ids": [
+              "E9513-A001-R0013",
+              "E9513-A001-R0014",
+              "E9513-A001-R0015",
+              "E9513-A001-R0016",
+              "E9513-A001-R0017"
+            ],
+            "resolution": null,
+            "resolution_record_ids": []
+          }
+        ],
+        "limitations": [
+          "Entirely simulated engineering example"
+        ],
+        "significant": true,
+        "significance_rationale": "Demonstration relevant to authentication research",
+        "supersedes": null
+      },
+      {
+        "validation_id": "VAL-003",
+        "observation_reference": {
+          "investigation_id": "SYNTH-PIPELINE",
+          "analysis_run_id": "demo-control",
+          "observation_category": "configuration_assessment",
+          "observation_id": "OBS-CFG-004"
+        },
+        "snapshot": "0000000000000000000000000000000000000000000000000000000000000000",
+        "reviewer_id": "SIMULATED-REVIEWER",
+        "reviewed_at": "2026-02-03T00:00:00+00:00",
+        "status": "confirmed",
+        "verification_method": "Simulated review of every supporting fact and prerequisite",
+        "comparison_ids": [
+          "CMP-011",
+          "CMP-012",
+          "CMP-013",
+          "CMP-014"
+        ],
+        "decision_rationale": "Accept only the documented analytical proposition, not exploitability or attack attribution",
+        "coverage_rationale": "Every primary record and applicability prerequisite has a separately selected observed counterpart",
+        "confidence": "medium",
+        "confidence_rationale": "Synthetic relevant corroboration with explicit methodology limitations",
+        "review_origin": "simulated",
+        "discrepancies": [],
+        "limitations": [
+          "Entirely simulated engineering example"
+        ],
+        "significant": true,
+        "significance_rationale": "Demonstration relevant to authentication research",
+        "supersedes": null
+      }
+    ]
+  }
+}

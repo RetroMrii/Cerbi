@@ -1,0 +1,12 @@
+{"__REALTIME_TIMESTAMP":"1700000000123456","__CURSOR":"synthetic-cursor-1","_HOSTNAME":"SYNTH-LAB-01","SYSLOG_IDENTIFIER":"sshd","_SYSTEMD_UNIT":"ssh.service","_PID":"120","MESSAGE":"Failed password for invalid user demo from 192.0.2.10 port 50022 ssh2"}
+{"__REALTIME_TIMESTAMP":"1700000000123456","__CURSOR":"synthetic-cursor-1","_HOSTNAME":"SYNTH-LAB-01","SYSLOG_IDENTIFIER":"sshd","_SYSTEMD_UNIT":"ssh.service","_PID":"120","MESSAGE":"Failed password for invalid user demo from 192.0.2.10 port 50022 ssh2"}
+{"__REALTIME_TIMESTAMP":"1700000000123456","_HOSTNAME":"SYNTH-LAB-01","SYSLOG_IDENTIFIER":"sshd","MESSAGE":"Failed password for invalid user demo from 192.0.2.10 port 50022 ssh2"}
+{"__REALTIME_TIMESTAMP":"1700000001123456","__CURSOR":"synthetic-cursor-4","_HOSTNAME":"SYNTH-LAB-01","SYSLOG_IDENTIFIER":"sshd","MESSAGE":"Accepted publickey for demo from 192.0.2.10 port 50023 ssh2: ED25519 synthetic-fingerprint"}
+{"__REALTIME_TIMESTAMP":"1700000002123456","_HOSTNAME":"SYNTH-LAB-01","SYSLOG_IDENTIFIER":"sshd","MESSAGE":"pam_unix(sshd:session): session opened for user demo(uid=1000) by (uid=0)"}
+{"__REALTIME_TIMESTAMP":"1700000003123456","_HOSTNAME":"SYNTH-LAB-01","SYSLOG_IDENTIFIER":"sshd","MESSAGE":"pam_unix(sshd:session): session closed for user demo"}
+{"__REALTIME_TIMESTAMP":"1700000004123456","_HOSTNAME":"SYNTH-LAB-01","SYSLOG_IDENTIFIER":"sudo","MESSAGE":"pam_unix(sudo:auth): authentication failure; logname= uid=1000 euid=0 tty=/dev/pts/0 ruser= rhost= user="}
+{"__REALTIME_TIMESTAMP":"1700000005123456","_HOSTNAME":"SYNTH-LAB-01","SYSLOG_IDENTIFIER":"sudo","MESSAGE":"demo : TTY=pts/0 ; PWD=/home/demo ; USER=root ; COMMAND=/usr/bin/id"}
+{"SYSLOG_IDENTIFIER":"sshd","MESSAGE":"Authentication status unavailable in this synthetic record"}
+{"MESSAGE": malformed synthetic input}
+{"__REALTIME_TIMESTAMP":"1700000000123456","__CURSOR":"synthetic-cursor-1","_HOSTNAME":"SYNTH-LAB-01","SYSLOG_IDENTIFIER":"sshd","MESSAGE":"Failed password for different-demo from 192.0.2.10 port 50022 ssh2"}
+{"__REALTIME_TIMESTAMP":"1700000006123456","_HOSTNAME":"SYNTH-LAB-01","SYSLOG_IDENTIFIER":"cron","MESSAGE":"Synthetic unrelated scheduler event"}
